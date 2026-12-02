@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PAL COMPUTER & CYBER CAFE - অনলাইন পরিষেবা, PAN, Aadhaar, Banking, Print ও আরও অনেক কিছু।">
+  <title>PAL COMPUTER & CYBER CAFE</title>
+  <style>
+    :root{--navy:#10234d;--blue:#1769e0;--cyan:#11b8c9;--ink:#17233b;--muted:#65738b;--bg:#f4f8ff;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+    a{text-decoration:none;color:inherit}
+    .topbar{background:#0b1734;color:#eaf2ff;text-align:center;padding:8px 14px;font-size:13px}
+    header{background:linear-gradient(120deg,var(--navy),#174da0);color:white;padding:18px 5%;position:relative;overflow:hidden}
+    header:after{content:"";position:absolute;width:230px;height:230px;border:35px solid #ffffff12;border-radius:50%;right:-70px;top:-100px}
+    .nav{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px;position:relative;z-index:1}
+    .brand{font-size:21px;font-weight:800;letter-spacing:.4px}
+    .brand small{display:block;font-size:11px;font-weight:500;color:#bfeaff;letter-spacing:2px}
+    .navlinks{display:flex;gap:20px;font-size:14px}
+    .navlinks a:hover{color:#70edff}
+    .hero{max-width:1120px;margin:auto;padding:62px 5% 70px;display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
+    .eyebrow{color:#a8f3ff;font-weight:700;font-size:13px;letter-spacing:1px}
+    .hero h1{font-size:clamp(32px,5vw,54px);line-height:1.18;margin:12px 0 16px}
+    .hero p{color:#e0eaff;max-width:600px;font-size:16px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:700;font-size:14px}
+    .btn-primary{background:#12c4d5;color:#08234a}
+    .btn-light{border:1px solid #ffffff88;color:white}
+    .hero-card{background:#ffffff14;border:1px solid #ffffff35;border-radius:22px;padding:25px;backdrop-filter:blur(8px)}
+    .hero-card .big{font-size:42px}
+    .hero-card h3{margin:8px 0}
+    .hero-card p{font-size:14px;color:#dceaff}
+    main{max-width:1120px;margin:auto;padding:0 5%}
+    section{padding:48px 0}
+    .section-head{text-align:center;margin-bottom:26px}
+    .section-head span{color:var(--blue);font-weight:800;font-size:12px;letter-spacing:1.5px}
+    .section-head h2{font-size:29px;margin:5px 0}
+    .section-head p{color:var(--muted);font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{background:white;border:1px solid #e4ebf6;border-radius:17px;padding:20px;box-shadow:0 8px 24px #183d7010}
+    .ico{width:46px;height:46px;display:grid;place-items:center;background:#eaf3ff;border-radius:14px;font-size:23px;margin-bottom:12px}
+    .service h3{font-size:17px;margin-bottom:5px}
+    .service p{font-size:13px;color:var(--muted)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+    .aboutbox{background:linear-gradient(135deg,#e8f4ff,#e9fcff);padding:27px;border-radius:20px}
+    .aboutbox h2{font-size:27px;margin-bottom:10px}
+    .aboutbox p{color:#52647d;font-size:14px}
+    .ticks{list-style:none;margin-top:15px}
+    .ticks li{margin:7px 0;font-size:14px}
+    .ticks li:before{content:"✓";color:#079b83;font-weight:900;margin-right:9px}
+    .contact{background:#10234d;color:white;border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contact p{color:#d7e5ff;font-size:14px;margin:7px 0}
+    .contact a{color:#8ef1ff;overflow-wrap:anywhere}
+    .contact .btn{background:#12c4d5;color:#08234a;margin-top:12px}
+    footer{text-align:center;padding:22px 12px;color:#738098;font-size:12px}
+    @media(max-width:760px){
+      .nav{align-items:flex-start;flex-direction:column}.navlinks{gap:13px;flex-wrap:wrap;font-size:13px}
+      .hero{grid-template-columns:1fr;padding-top:42px;gap:22px}.hero-card{max-width:420px}
+      .grid{grid-template-columns:repeat(2,1fr)}.about,.contact{grid-template-columns:1fr}
+    }
+    @media(max-width:460px){.grid{grid-template-columns:1fr}.hero h1{font-size:34px}.section-head h2{font-size:25px}.service{padding:17px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">আপনার বিশ্বস্ত ডিজিটাল পরিষেবা কেন্দ্র · Biswanathpur Camp, Taki Road</div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">PAL COMPUTER <small>& CYBER CAFE</small></a>
+      <div class="navlinks">
+        <a href="#home">হোম</a><a href="#services">পরিষেবা</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a>
+      </div>
+    </nav>
+    <div class="hero" id="home">
+      <div>
+        <div class="eyebrow">WELCOME TO PAL COMPUTER & CYBER CAFE</div>
+        <h1>আপনার সব ডিজিটাল কাজ,<br>এক জায়গাতেই।</h1>
+        <p>অনলাইন ফর্ম, PAN Card, Aadhaar সংক্রান্ত পরিষেবা, Banking Service, প্রিন্ট, ফটোকপি ও আরও অনেক কাজের জন্য যোগাযোগ করুন।</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:9932132743">📞 এখনই ফোন করুন</a>
+          <a class="btn btn-light" href="#services">পরিষেবাগুলি দেখুন</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="big">💻</div>
+        <h3>PAL COMPUTER</h3>
+        <p>সহজ, দ্রুত ও নির্ভরযোগ্য ডিজিটাল পরিষেবা পাওয়ার আপনার ঠিকানা।</p>
+        <p style="margin-top:14px">📍 Biswanathpur Camp, Taki Road, North 24 Parganas</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="services">
+      <div class="section-head"><span>OUR SERVICES</span><h2>আমাদের পরিষেবা</h2><p>আপনার প্রয়োজনীয় কাজগুলি যত্নসহকারে সম্পন্ন করার চেষ্টা করি।</p></div>
+      <div class="grid">
+        <article class="service"><div class="ico">📝</div><h3>Online Form Fill-up</h3><p>বিভিন্ন অনলাইন আবেদন ও ফর্ম পূরণ।</p></article>
+        <article class="service"><div class="ico">🪪</div><h3>PAN Card Service</h3><p>PAN Card আবেদন ও সংশ্লিষ্ট সহায়তা।</p></article>
+        <article class="service"><div class="ico">🆔</div><h3>Aadhaar Service</h3><p>উপলব্ধ Aadhaar-সম্পর্কিত পরিষেবায় সহায়তা।</p></article>
+        <article class="service"><div class="ico">🏦</div><h3>Banking Service</h3><p>উপলব্ধ ব্যাংকিং ও ডিজিটাল লেনদেন পরিষেবা।</p></article>
+        <article class="service"><div class="ico">🖨️</div><h3>Print & Photocopy</h3><p>প্রিন্ট, ফটোকপি ও প্রয়োজনীয় ডকুমেন্ট পরিষেবা।</p></article>
+        <article class="service"><div class="ico">📄</div><h3>Lamination</h3><p>ডকুমেন্ট ও কার্ড ল্যামিনেশন।</p></article>
+        <article class="service"><div class="ico">🎫</div><h3>Ticket Booking</h3><p>উপলব্ধ টিকিট বুকিং পরিষেবায় সহায়তা।</p></article>
+        <article class="service"><div class="ico">🏢</div><h3>Trade Licence</h3><p>ট্রেড লাইসেন্সের আবেদন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">🌐</div><h3>Cyber Cafe</h3><p>কম্পিউটার ও ইন্টারনেট-ভিত্তিক বিভিন্ন কাজ।</p></article>
+        <article class="service"><div class="ico">💳</div><h3>AEPS Service</h3><p>উপলব্ধ AEPS ব্যাংকিং পরিষেবা।</p></article>
+        <article class="service"><div class="ico">💸</div><h3>Money Transfer</h3><p>দেশের মধ্যে টাকা পাঠানোর পরিষেবা।</p></article>
+        <article class="service"><div class="ico">🏧</div><h3>Cash Withdrawal</h3><p>উপলব্ধ ব্যাংকিং চ্যানেলে নগদ তোলার সুবিধা।</p></article>
+        <article class="service"><div class="ico">🔎</div><h3>Balance Enquiry</h3><p>ব্যাংক অ্যাকাউন্টের ব্যালেন্স জানার পরিষেবা।</p></article>
+        <article class="service"><div class="ico">🧾</div><h3>Mini Statement</h3><p>সাম্প্রতিক লেনদেনের বিবরণ পাওয়ার সহায়তা।</p></article>
+        <article class="service"><div class="ico">💡</div><h3>Electricity Bill Payment</h3><p>বিদ্যুৎ বিল জমা দেওয়ার পরিষেবা।</p></article>
+        <article class="service"><div class="ico">📱</div><h3>Mobile Recharge</h3><p>মোবাইল রিচার্জ পরিষেবা।</p></article>
+        <article class="service"><div class="ico">🛂</div><h3>Passport Apply</h3><p>পাসপোর্ট আবেদন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">🗳️</div><h3>Voter Card Service</h3><p>ভোটার কার্ড আবেদন ও সংশোধনে সহায়তা।</p></article>
+        <article class="service"><div class="ico">🚗</div><h3>Driving Licence</h3><p>ড্রাইভিং লাইসেন্স আবেদন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">🚆</div><h3>Railway Ticket</h3><p>উপলব্ধ রেল টিকিট বুকিং পরিষেবা।</p></article>
+        <article class="service"><div class="ico">👶</div><h3>Birth Certificate</h3><p>জন্ম শংসাপত্র আবেদন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">📜</div><h3>Caste Certificate</h3><p>জাতিগত শংসাপত্রের আবেদন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">💰</div><h3>Income Certificate</h3><p>আয়ের শংসাপত্রের আবেদন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">🏠</div><h3>Residence Certificate</h3><p>বাসস্থানের শংসাপত্রের আবেদন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">🧮</div><h3>GST Registration</h3><p>GST রেজিস্ট্রেশন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">🏭</div><h3>Udyam Registration</h3><p>উদ্যোগ/MSME রেজিস্ট্রেশন সংক্রান্ত সহায়তা।</p></article>
+        <article class="service"><div class="ico">👷</div><h3>PF Service</h3><p>উপলব্ধ PF ও EPFO পরিষেবায় সহায়তা।</p></article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <div class="aboutbox">
+          <span style="color:#1769e0;font-weight:800;font-size:12px;letter-spacing:1px">WHY CHOOSE US</span>
+          <h2>PAL COMPUTER & CYBER CAFE</h2>
+          <p>Biswanathpur Camp, Taki Road-এ আপনার দৈনন্দিন ডিজিটাল প্রয়োজনের জন্য যোগাযোগ করুন। পরিষেবা ও প্রয়োজনীয় কাগজপত্র সম্পর্কে আগে ফোন করে জেনে নিতে পারেন।</p>
+          <ul class="ticks"><li>সহজভাবে পরিষেবা সম্পর্কে জানুন</li><li>ফোনে যোগাযোগের সুবিধা</li><li>বিভিন্ন ডিজিটাল কাজের সহায়তা</li></ul>
+        </div>
+        <div>
+          <div class="section-head" style="text-align:left;margin:0 0 12px"><span>VISIT US</span><h2>আমাদের ঠিকানা</h2></div>
+          <p style="color:#65738b">📍 Biswanathpur Camp, Taki Road,<br>North 24 Parganas, West Bengal, India</p>
+          <p style="color:#65738b;margin-top:12px">📞 9932132743</p>
+          <p style="color:#65738b">✉️ cscpalcomputer663@gmail.com</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head"><span>GET IN TOUCH</span><h2>যোগাযোগ করুন</h2><p>পরিষেবা সম্পর্কে জানতে বা প্রয়োজনীয় তথ্যের জন্য ফোন বা ইমেল করুন।</p></div>
+      <div class="contact">
+        <div><h2>PAL COMPUTER & CYBER CAFE</h2><p>📍 Biswanathpur Camp, Taki Road, North 24 Parganas, West Bengal, India</p></div>
+        <div>
+          <p>📞 ফোন: <a href="tel:9932132743">9932132743</a></p>
+          <p>✉️ ইমেল: <a href="mailto:cscpalcomputer663@gmail.com">cscpalcomputer663@gmail.com</a></p>
+          <a class="btn" href="https://wa.me/919932132743" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 PAL COMPUTER & CYBER CAFE. সর্বস্বত্ব সংরক্ষিত।</footer>
+</body>
+</html>
